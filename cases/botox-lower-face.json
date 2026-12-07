@@ -1,0 +1,109 @@
+{
+  "id": "botox-lower-face",
+  "schemaVersion": "1.0",
+  "specialty": "aesthetic-dermatology",
+  "procedure": "botulinum-toxin-lower-face",
+  "phase": { "en": "Case 2 · Lower face", "ar": "الحالة 2 · الجزء السفلي من الوجه" },
+  "title": { "en": "\"A slimmer jaw and less gum when I smile\"", "ar": "”فك أنحف وابتسامة تظهر لثة أقل”" },
+  "blurb": {
+    "en": "29-year-old woman, lower-face aesthetic assessment before botulinum toxin: masseter and gummy smile.",
+    "ar": "سيدة 29 سنة، تقييم تجميلي للجزء السفلي من الوجه قبل حقن الـ Botox — عضلة الـ masseter والابتسامة اللثوية (gummy smile)."
+  },
+  "patient": {
+    "name": { "en": "Ms. D.F.", "ar": "الآنسة D.F." },
+    "age": 29,
+    "sex": "female",
+    "skinType": "Fitzpatrick IV",
+    "personaLanguage": { "en": "English", "ar": "Egyptian Arabic" }
+  },
+  "opening": {
+    "en": "I want my jaw to look slimmer, more V-shaped. And while we're at it, can you do something about how much gum shows when I smile? I saw a video online about 'jaw Botox' and I want the same thing.",
+    "ar": "عاوزة فكي يبقى شكله أنحف وأقرب لشكل حرف V — وبما إننا كده، ممكن كمان تعمل حاجة في موضوع ظهور اللثة وأنا بضحك؟ شفت فيديو أونلاين عن 'jaw Botox' وعاوزة أعمل نفس الحاجة."
+  },
+  "animateLabel": { "en": "Clench and smile", "ar": "قفل الفك والابتسامة" },
+  "facts": [
+    {
+      "en": "Noticed her jaw looking 'square' a few years ago, more so recently. No previous toxin or filler anywhere.",
+      "ar": "لاحظت إن شكل فكها 'مربع' من كام سنة، وزاد أكتر مؤخرًا. معملتش توكسين ولا فيلر قبل كده في أي مكان."
+    },
+    {
+      "en": "If asked about habits: admits to grinding her teeth at night (bruxism); her partner hears it, and she sometimes wakes with jaw pain. Has never seen a dentist about it.",
+      "ar": "لو اتسألت عن عاداتها: بتعترف إنها بتصرّف بأسنانها بالليل (bruxism) — شريك حياتها قالها إنه بيسمع الصوت ده — وأحيانًا بتصحى وفكها بيوجعها. معرضتش الموضوع على دكتور أسنان قبل كده."
+    },
+    {
+      "en": "Chews gum a lot throughout the day.",
+      "ar": "بتمضغ علكة كتير طول اليوم."
+    },
+    {
+      "en": "About the gummy smile: says it has 'always been like that' and shows more in photos and when laughing.",
+      "ar": "بالنسبة للابتسامة اللثوية: بتقول إنها 'دايمًا كانت كده'، وبتبان أكتر في الصور ولما بتضحك."
+    },
+    {
+      "en": "No difficulty chewing or swallowing, no facial weakness, no known TMJ diagnosis.",
+      "ar": "مفيش صعوبة في المضغ أو البلع، مفيش ضعف في عضلات الوش، ومفيش تشخيص معروف لمشكلة في مفصل الفك (TMJ)."
+    },
+    {
+      "en": "Mentions in passing that her cheeks have become 'a bit hollow' since losing weight last year, but insists she only wants Botox today, not filler.",
+      "ar": "بتقول عرضًا إن خدودها بقت 'غايرة شوية' من بعد ما نزل وزنها السنة اللي فاتت، بس بتأكد إنها مهتمة بالـ Botox بس النهاردة، مش الفيلر."
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "masseter_l", "x": 100, "y": 210, "category": "muscle",
+      "label": { "en": "Left masseter", "ar": "عضلة الـ Masseter اليسرى" },
+      "rest": { "en": "At rest: mild palpable bulk at the jaw angle.", "ar": "في وضع الراحة: في انتفاخ بسيط محسوس عند زاوية الفك." },
+      "animated": {
+        "en": "On clenching: the muscle bulges clearly at both jaw angles, consistent with masseter hypertrophy, which fits her bruxism history.",
+        "ar": "لما بتقفل سنانها: العضلة بتبان بارزة بوضوح عند زاوية الفك في الجانبين، وده متوافق مع تضخم عضلة الـ masseter (masseter hypertrophy) — وده منطقي مع تاريخها في الصرير الليلي (bruxism)."
+      }
+    },
+    {
+      "id": "masseter_r", "x": 200, "y": 210, "category": "muscle",
+      "label": { "en": "Right masseter", "ar": "عضلة الـ Masseter اليمنى" },
+      "rest": { "en": "At rest: mild palpable bulk, symmetric with the left.", "ar": "في وضع الراحة: في انتفاخ بسيط محسوس عند زاوية الفك، متماثل مع الجانب الأيسر." },
+      "animated": { "en": "On clenching: bulges symmetrically with the left.", "ar": "لما بتقفل سنانها: بتبرز بشكل متماثل مع الجانب الأيسر." }
+    },
+    {
+      "id": "parotid_l", "x": 80, "y": 190, "category": "duct-and-nerve",
+      "label": { "en": "Parotid duct and buccal branch of facial nerve (left)", "ar": "منطقة قناة الـ Parotid وفرع العصب الوجهي الشدقي (يسار)" },
+      "rest": {
+        "en": "A landmark, not a visible finding: the parotid duct runs roughly midway between the ear and the mid upper lip, and the buccal branch of the facial nerve passes nearby.",
+        "ar": "معلم تشريحي مش لقطة ظاهرة: قناة الـ parotid duct بتعدي تقريبًا هنا، في منتصف المسافة بين الأذن ومنتصف الشفة العليا، وفرع الـ buccal من العصب الوجهي (facial nerve) بيمر قريب من هنا."
+      },
+      "animated": {
+        "en": "Injecting too superficially or too anteriorly here risks the duct and the nerve branch that moves the smile; deep, posterior-inferior injection within the muscle belly is safer.",
+        "ar": "الحقن في المنطقة دي لو كان سطحي أوي أو قدام أوي (anterior) بيبقى فيه خطورة على القناة وعلى فرع العصب اللي بيحرك الابتسامة — الحقن العميق، وناحية الخلف والأسفل جوه بطن العضلة نفسها، بيكون أأمن."
+      }
+    },
+    {
+      "id": "dao_l", "x": 122, "y": 238, "category": "muscle",
+      "label": { "en": "Left oral commissure / DAO", "ar": "زاوية الفم اليسرى / عضلة الـ DAO" },
+      "rest": { "en": "At rest: corners of the mouth level.", "ar": "في وضع الراحة: زاوية الفم في نفس المستوى." },
+      "animated": {
+        "en": "On frowning or speaking: slight downward pull of the left corner (depressor anguli oris) with an early marionette line.",
+        "ar": "لما بتعبس/بتتكلم: في شد خفيف لتحت في زاوية الفم اليسرى (نشاط عضلة depressor anguli oris) مع بداية ظهور خط marionette line."
+      }
+    },
+    {
+      "id": "dao_r", "x": 178, "y": 238, "category": "muscle",
+      "label": { "en": "Right oral commissure / DAO", "ar": "زاوية الفم اليمنى / عضلة الـ DAO" },
+      "rest": { "en": "At rest: level with the left.", "ar": "في وضع الراحة: نفس مستوى الجانب الأيسر." },
+      "animated": { "en": "Mirrors the left, slightly milder.", "ar": "بيماثل الجانب الأيسر، بس أخف شوية." }
+    },
+    {
+      "id": "upper_lip", "x": 150, "y": 218, "category": "muscle",
+      "label": { "en": "Upper-lip elevators (gummy smile)", "ar": "منطقة عضلات رافعة الشفة العليا (الابتسامة اللثوية)" },
+      "rest": { "en": "At rest: normal upper-lip position.", "ar": "في وضع الراحة: وضع الشفة العليا طبيعي." },
+      "animated": {
+        "en": "On full smile: the upper lip rises more than normal, showing several millimetres of gum, consistent with hyperactive lip elevators. This is a completely separate target from the masseter, treated with a very small, precise dose; overdosing can flatten the smile or cause lip asymmetry.",
+        "ar": "في الابتسامة الكاملة: الشفة العليا بترتفع أكتر من المعدل الطبيعي، وده بيكشف كام مليمتر من اللثة فوق السنان — وده متوافق مع فرط نشاط عضلات رفع الشفة العليا، وده هدف علاجي مختلف تمامًا عن الـ masseter وبيتعالج بجرعة صغيرة جدًا ومحددة بدقة؛ لو الجرعة زيادة هنا ممكن تسطّح الابتسامة أو تسبب عدم تماثل في الشفة."
+      }
+    }
+  ],
+  "safetyCriticalHotspots": ["parotid_l", "upper_lip"],
+  "answerKey": {
+    "en": "Two separate problems needing two separate, correctly matched treatments: bilateral masseter hypertrophy (likely driven by bruxism; worth a dental referral for a night guard alongside, not instead of, toxin), treated with deep intramuscular injection in the posterior-inferior muscle belly, away from the parotid duct and buccal branch running anteriorly; and the gummy smile, treated as a completely separate target with a much smaller dose to the upper-lip elevators, not folded into the masseter plan. A trainee who treats both as one generic 'lower-face Botox' without separating muscles and doses has missed the core of the case. The cheek hollowing she mentions is a filler issue, not a toxin issue: the right answer notes it and defers it rather than ignoring it or promising toxin will fix it.",
+    "ar": "في الحالة دي مشكلتين منفصلتين ومحتاجين علاجين منفصلين ومتوافقين بشكل صحيح: تضخم عضلة الـ masseter (في الجانبين، وغالبًا سببه الصرير الليلي bruxism — يستاهل تحويلها لدكتور أسنان عشان واقي ليلي night-guard جنب الـ Botox مش بدل منه) وده بيتعالج بحقن عميق داخل العضلة في الجزء الخلفي-السفلي من بطن العضلة، بعيد عن قناة الـ parotid وفرع العصب الوجهي الشدقي اللي بيمر قدام؛ والابتسامة اللثوية بتتعالج كهدف منفصل تمامًا وبجرعة أصغر بكتير في منطقة عضلات رفع الشفة العليا، مش تتحط جوه خطة الـ masseter. المتدرب اللي بيعامل الاتنين كأنهم 'Botox جزء سفلي' واحد عام من غير ما يفرّق بين العضلات والجرعات يبقى فاته جوهر الحالة. موضوع غور الخدين اللي المريضة ذكرته ده كلام عن فيلر مش توكسين — الإجابة الصح تلاحظه وتأجله، مش تتجاهله أو توعد إن التوكسين هيحله."
+  },
+  "clinicalReviewStatus": "draft — not yet peer-reviewed by an independent clinician"
+}
