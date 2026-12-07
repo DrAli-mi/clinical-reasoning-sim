@@ -1,0 +1,121 @@
+{
+  "id": "clinical-reasoning-4domain",
+  "version": "1.0.0",
+  "basedOn": "Adapted from the clinical reasoning rubric of Furze et al. (2015), with explicit level anchors written for aesthetic-medicine pre-injection assessment.",
+  "scale": {
+    "min": 1,
+    "max": 4,
+    "levels": {
+      "1": { "en": "Weak", "ar": "ضعيف" },
+      "2": { "en": "Average", "ar": "متوسط" },
+      "3": { "en": "Good", "ar": "جيد" },
+      "4": { "en": "Excellent", "ar": "ممتاز" }
+    }
+  },
+  "domains": [
+    {
+      "key": "dataGathering",
+      "label": { "en": "Data Gathering", "ar": "جمع البيانات" },
+      "description": {
+        "en": "Takes a structured, thorough history and examination; separates relevant from irrelevant findings; uncovers complicating details.",
+        "ar": "أخذ تاريخ مرضي وفحص منظم وشامل؛ بيفرّق بين الملاحظات المهمة وغير المهمة؛ وبيكشف التفاصيل المعقّدة."
+      },
+      "levels": {
+        "4": {
+          "en": "Gathers history and examination systematically across all relevant regions, at rest and in motion; correctly separates normal age-related change from a safety-relevant finding even when the patient did not volunteer it; clearly examines danger zones and anatomical landmarks before proposing a plan.",
+          "ar": "بيجمع التاريخ والفحص بشكل منظم في كل المناطق المهمة، في حالتي الراحة والحركة (static & dynamic)؛ وبيفرّق صح بين التغير الطبيعي المرتبط بالعمر واللقطة اللي ليها علاقة بالأمان حتى لو المريض ماقالهاش من نفسه؛ وبيفحص مناطق الـ danger zones والمعالم التشريحية بوضوح قبل ما يقترح خطة."
+        },
+        "3": {
+          "en": "Gathers most key history and examination elements with some dynamic assessment; identifies the main abnormal finding but may miss one contributing region or danger zone.",
+          "ar": "بيجمع معظم عناصر التاريخ والفحص المهمة، وفيه شوية تقييم للحالة الـ dynamic؛ وبيحدد اللقطة غير الطبيعية الأساسية بس ممكن يقصّر في فحص منطقة أو danger zone واحدة مساهمة في الحالة."
+        },
+        "2": {
+          "en": "Gathers a partial picture, relying mainly on the chief complaint; skips several key regions or the dynamic state; misses an available safety-critical landmark.",
+          "ar": "بيجمع صورة جزئية بس — بيعتمد أساسًا على الشكوى الأساسية، وبيتخطى كذا منطقة مهمة أو حالة الـ dynamic، وبيفوّت معلم تشريحي مهم للأمان كان متاح يفحصه."
+        },
+        "1": {
+          "en": "Minimal or disorganized examination; takes the patient's request at face value without independent assessment; barely uses the examination step or examines only the complaint area.",
+          "ar": "فحص بسيط جدًا أو غير منظم — بياخد كلام المريض زي ما هو من غير فحص مستقل؛ وبالكاد بيستخدم خطوة الفحص أو بيفحص بس منطقة الشكوى الأساسية."
+        }
+      }
+    },
+    {
+      "key": "diagnosticFormulation",
+      "label": { "en": "Diagnostic Formulation", "ar": "التشخيص" },
+      "description": {
+        "en": "Integrates findings accurately; reaches a correct assessment of the aging pattern and treatment suitability; separates coexisting problems that need different treatments.",
+        "ar": "بيربط بين الملاحظات بدقة؛ وبيوصل لتقييم صحيح لنمط التقدم في السن ومدى الملاءمة للعلاج، وبيفرّق بين مشاكل متزامنة محتاجة علاجات مختلفة."
+      },
+      "levels": {
+        "4": {
+          "en": "Integrates history and examination to a correct assessment of aging pattern and suitability; correctly separates coexisting problems that need different treatments instead of merging them into one generic problem.",
+          "ar": "بيربط التاريخ والفحص بدقة عشان يوصل لتقييم صحيح لنمط التقدم في السن ومدى الملاءمة للعلاج؛ وبيفرّق صح بين المشاكل المتزامنة اللي محتاجة علاجات مختلفة بدل ما يحطهم في مشكلة واحدة عامة."
+        },
+        "3": {
+          "en": "Reaches a broadly correct assessment but does not fully separate two distinct problems, or slightly over- or under-states severity.",
+          "ar": "بيوصل لتقييم صحيح بشكل عام، بس مش بيفرّق كفاية بين مشكلتين مختلفتين، أو بيبالغ/يقلل شوية من درجة الحالة."
+        },
+        "2": {
+          "en": "Partially correct assessment; misses an important distinguishing feature; treats the case more generically than the actual findings allow.",
+          "ar": "بيوصل لتقييم صحيح جزئيًا؛ وبيفوّت خاصية مميزة مهمة؛ وبيتعامل مع الحالة بشكل عام/كتابي أكتر من اللي الملاحظات الفعلية بتديه."
+        },
+        "1": {
+          "en": "Incorrect or absent assessment; does not identify the aging pattern or the key complicating point of the case.",
+          "ar": "التقييم غلط أو مش موجود خالص — مابيحددش نمط التقدم في السن أو النقطة المعقّدة الأساسية في الحالة."
+        }
+      }
+    },
+    {
+      "key": "justification",
+      "label": { "en": "Justification of Decisions", "ar": "تبرير القرارات" },
+      "description": {
+        "en": "Makes reasoning explicit; weighs evidence for and against alternatives; checks intuition with analytical reasoning (System 1 to System 2).",
+        "ar": "بيوضّح تفكيره بشكل صريح؛ وبيوازن بين الأدلة المؤيدة والمعارضة للبدائل؛ وبيتحقق من حدسه بتفكير تحليلي (من System 1 لـ System 2)."
+      },
+      "levels": {
+        "4": {
+          "en": "Makes reasoning explicit and links every decision to a specific finding; explains why a simpler or alternative plan was rejected; shows a clear move from first impression to a verified, evidence-based conclusion.",
+          "ar": "بيوضّح تفكيره بشكل صريح وبيربط كل قرار بدليل محدد جمعه؛ وبيوضّح ليه رفض خطة أبسط أو بديلة؛ وبيظهر انتقال واضح من انطباع أولي لاستنتاج متحقق منه ومبني على أدلة."
+        },
+        "3": {
+          "en": "Justifies the main decisions with reference to findings, but some justification is implicit or a plausible alternative is not addressed.",
+          "ar": "بيبرر القرارات الأساسية بالرجوع للملاحظات، بس التبرير جزء منه ضمني أو مابيتناولش بديل منطقي محتمل."
+        },
+        "2": {
+          "en": "Gives a plan with little justification; says what more than why, with limited reference to findings.",
+          "ar": "بيدي خطة بتبرير قليل — بيقول هيعمل إيه أكتر من ليه، وبيرجع للملاحظات بشكل محدود."
+        },
+        "1": {
+          "en": "No real justification; decisions look pre-set or pattern-based rather than tied to this patient's findings.",
+          "ar": "مفيش تبرير حقيقي؛ القرارات شكلها جاهزة أو مبنية على نمط عام، مش مرتبطة بملاحظات المريض ده بالذات."
+        }
+      }
+    },
+    {
+      "key": "managementPlanning",
+      "label": { "en": "Management Planning", "ar": "خطة العلاج" },
+      "description": {
+        "en": "Proposes a safe, individualized plan that accounts for the complicating factors found and correctly defines what belongs to this visit.",
+        "ar": "بيقترح خطة آمنة ومخصصة للحالة، وبتاخد في الاعتبار العوامل المعقّدة اللي ظهرت، وبتحدد صح اللي يخص الزيارة دي بالذات."
+      },
+      "levels": {
+        "4": {
+          "en": "Plan is safe, individualized and clearly adjusted for the complicating factor discovered; correctly flags what is outside this visit's scope instead of over-promising.",
+          "ar": "الخطة آمنة، مخصصة، ومتعدّلة بوضوح عشان تراعي العامل المعقّد اللي اتكتشف؛ وبتحدد صح اللي برا نطاق الزيارة دي بدل الوعد بأكتر من اللازم."
+        },
+        "3": {
+          "en": "Plan is safe and mostly individualized but misses a detail, such as naming a danger structure to avoid or fully separating two concurrent treatment goals.",
+          "ar": "الخطة آمنة ومخصصة في معظمها بس فيها تفصيلة ناقصة — زي ما تحددش تركيب تشريحي خطر لازم نتجنبه، أو ما تفصلش تمامًا بين هدفين علاجيين متزامنين."
+        },
+        "2": {
+          "en": "Plan is broadly safe but not individualized: a standard protocol applied without adapting to this patient's findings.",
+          "ar": "الخطة آمنة بشكل عام بس مش مخصصة — بروتوكول قياسي متطبق من غير ما يتكيف مع ملاحظات المريض ده بالذات."
+        },
+        "1": {
+          "en": "Plan is unsafe or ignores a key complicating factor discovered during the case.",
+          "ar": "الخطة غير آمنة أو بتتجاهل عامل معقّد أساسي اتكتشف أثناء الحالة."
+        }
+      }
+    }
+  ]
+}
