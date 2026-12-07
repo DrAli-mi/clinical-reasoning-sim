@@ -1,0 +1,14 @@
+{
+  "name": "clinical-reasoning-sim",
+  "version": "0.1.0",
+  "description": "An open, multilingual engine and case format for AI virtual-patient simulations that teach and assess clinical reasoning.",
+  "type": "module",
+  "main": "engine/engine.js",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "example": "node examples/anthropic.js"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["medical-education", "clinical-reasoning", "virtual-patient", "simulation", "rubric", "llm", "arabic", "dermatology"]
+}
