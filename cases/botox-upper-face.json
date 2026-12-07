@@ -1,0 +1,124 @@
+{
+  "id": "botox-upper-face",
+  "schemaVersion": "1.0",
+  "specialty": "aesthetic-dermatology",
+  "procedure": "botulinum-toxin-upper-face",
+  "phase": { "en": "Case 1 · Upper face", "ar": "الحالة 1 · الجزء العلوي من الوجه" },
+  "title": { "en": "\"I look tired and upset\"", "ar": "”شكلي متعبة وزعلانة”" },
+  "blurb": {
+    "en": "42-year-old woman, upper-face aging assessment before botulinum toxin: forehead, glabella and crow's feet.",
+    "ar": "سيدة 42 سنة، تقييم علامات التقدم في العمر بالجزء العلوي من الوجه قبل حقن الـ Botox — الجبهة (forehead)، الجبين بين الحواجب (glabella)، وخطوط الضحك (crow's feet)."
+  },
+  "patient": {
+    "name": { "en": "Mrs. N.H.", "ar": "السيدة N.H." },
+    "age": 42,
+    "sex": "female",
+    "skinType": "Fitzpatrick III",
+    "personaLanguage": { "en": "English", "ar": "Egyptian Arabic" }
+  },
+  "opening": {
+    "en": "Doctor, people keep asking me if I'm tired or upset, and I'm not at all. I want to treat these forehead and frown lines with Botox. My colleague had it done and she looks so refreshed.",
+    "ar": "دكتور، الناس بتسألني دايمًا لو أنا متعبة أو زعلانة، وأنا مش كده خالص. عاوزة أعالج خطوط الجبهة والعبوس دي بالـ Botox — زميلتي عملته وبقى شكلها منتعش أوي."
+  },
+  "animateLabel": { "en": "Raise brows and frown", "ar": "رفع الحواجب والعبوس" },
+  "facts": [
+    {
+      "en": "Has been considering it for about two years; no previous treatment, no allergies, not pregnant or breastfeeding.",
+      "ar": "فكرت في الموضوع من حوالي سنتين؛ ماعملتش قبل كده، معندهاش حساسية من حاجة، مش حامل ولا بترضع."
+    },
+    {
+      "en": "Most bothered by the vertical lines between the brows and the horizontal forehead lines; says they show 'even when my face is completely still'.",
+      "ar": "أكتر حاجة بتضايقها الخطين الرأسيين بين الحواجب (glabella lines) وخطوط الجبهة الأفقية — بتقول إنهم ظاهرين 'حتى لما وشي يبقى ساكن خالص'."
+    },
+    {
+      "en": "Works long hours at a screen, raises her brows a lot when concentrating, and squints in bright light without sunglasses.",
+      "ar": "بتشتغل ساعات طويلة قدام الشاشة وبتقول إنها بترفع حواجبها كتير وهي بتركز، وبتضيق عينيها في الضوء القوي لو مش لابسة نضارة شمس."
+    },
+    {
+      "en": "No previous fillers or facial surgery. No history of eyelid droop or double vision.",
+      "ar": "معملتش فيلر ولا عمليات في وشها قبل كده. مفيش تاريخ لترهل الجفن أو ازدواج في الرؤية."
+    },
+    {
+      "en": "Only if asked directly about her brows or lids: her right lid has 'always looked a bit heavier than the left, since I was young'. She considers it normal and has never treated it.",
+      "ar": "لو اتسألت مباشرة عن حواجبها/جفونها: بتقول إن جفنها الأيمن 'دايمًا شكله أتقل شوية من الشمال، من وهي صغيرة' — وبتعتبره طبيعي بالنسبالها ومحاولتش تعالجه قبل كده."
+    },
+    {
+      "en": "Wants 'the strongest possible result' and a short consultation; tries to skip the discussion and go straight to injecting.",
+      "ar": "عاوزة 'أقوى نتيجة ممكنة' وعاوزة الكشف يبقى قصير — بتحاول تتخطى النقاش وتبدأ الحقن على طول."
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "forehead", "x": 150, "y": 70, "category": "muscle",
+      "label": { "en": "Forehead (frontalis)", "ar": "الجبهة (Frontalis)" },
+      "rest": {
+        "en": "At rest: two faint horizontal forehead lines visible even with the face still, so there is a static component, not only dynamic.",
+        "ar": "في وضع الراحة: في خطين أفقيين خفيفين في الجبهة ظاهرين حتى والوش ساكن — يعني في مكون static مش dynamic بس."
+      },
+      "animated": {
+        "en": "On brow raise: the horizontal lines deepen clearly across the whole forehead; frontalis contracts strongly and symmetrically.",
+        "ar": "لما بترفع حواجبها: الخطوط الأفقية بتتعمق بشكل واضح على عرض الجبهة كله، وعضلة الـ frontalis بتنقبض بقوة وبشكل متماثل على الجانبين."
+      }
+    },
+    {
+      "id": "glabella", "x": 150, "y": 118, "category": "vascular",
+      "label": { "en": "Glabella (procerus / corrugator)", "ar": "الجبين بين الحواجب (Glabella — procerus / corrugator)" },
+      "rest": {
+        "en": "At rest: a faint vertical line already visible between the brows, the start of a static component.",
+        "ar": "في وضع الراحة: في خط رأسي خفيف ظاهر بالفعل بين الحواجب — بداية مكون static."
+      },
+      "animated": {
+        "en": "On frowning: two deep vertical '11' lines form. The area is supplied by the supratrochlear and supraorbital arteries, branches of the ophthalmic artery, making it the most dangerous facial zone for vascular occlusion if injection is too deep or too medial.",
+        "ar": "لما بتعبس: بيتكون خطين رأسيين عميقين على شكل '11' بين الحواجب. المنطقة دي بيغذيها شريان الـ supratrochlear وشريان الـ supraorbital، وهما فروع من الـ ophthalmic artery — وده يخليها أخطر danger zone في الوش من ناحية احتمال انسداد وعائي (vascular occlusion) لو الحقن كان عميق أوي أو قريب من النص أوي."
+      }
+    },
+    {
+      "id": "brow_l", "x": 104, "y": 96, "category": "landmark",
+      "label": { "en": "Left brow position", "ar": "وضع الحاجب الأيسر" },
+      "rest": {
+        "en": "At rest: left brow roughly level with the right, at the orbital rim.",
+        "ar": "في وضع الراحة: الحاجب الأيسر تقريبًا في نفس مستوى الأيمن، على حافة الـ orbital rim."
+      },
+      "animated": {
+        "en": "On brow raise: left brow elevates normally with frontalis contraction, with no noticeable lag.",
+        "ar": "لما بترفع حواجبها: الحاجب الأيسر بيرتفع بشكل طبيعي مع انقباض الـ frontalis، من غير أي تأخر ملحوظ."
+      }
+    },
+    {
+      "id": "brow_r", "x": 196, "y": 96, "category": "landmark",
+      "label": { "en": "Right brow / lid position", "ar": "وضع الحاجب/الجفن الأيمن" },
+      "rest": {
+        "en": "At rest: right upper lid sits slightly lower than the left, a mild long-standing asymmetry. Important before treating frontalis: if frontalis is compensating, fully relaxing it may unmask or worsen a droop.",
+        "ar": "في وضع الراحة: الجفن العلوي الأيمن أقل شوية من الأيسر — عدم تماثل (asymmetry) خفيف وقديم، المريضة بتقول إنه موجود من وهي صغيرة مش حاجة جديدة. مهم قبل أي علاج للـ frontalis: لو الـ frontalis بيعوّض عن التقل ده، إرخاؤه بالكامل ممكن يظهر أو يزوّد الترهل (droop)."
+      },
+      "animated": {
+        "en": "On brow raise: the right side lifts slightly less than the left, consistent with the baseline asymmetry rather than a new finding.",
+        "ar": "لما بترفع حواجبها: الجانب الأيمن بيرتفع أقل شوية من الأيسر، وده متوافق مع عدم التماثل الأساسي مش لقطة جديدة."
+      }
+    },
+    {
+      "id": "crowsfeet_l", "x": 70, "y": 132, "category": "muscle",
+      "label": { "en": "Left lateral canthus (orbicularis oculi)", "ar": "زاوية العين الخارجية اليسرى (Orbicularis oculi)" },
+      "rest": { "en": "At rest: smooth skin, no visible lines.", "ar": "في وضع الراحة: الجلد أملس، مفيش خطوط ظاهرة." },
+      "animated": {
+        "en": "On smiling or squinting: fan-shaped crow's-feet lines radiate from the lateral canthus. Injection here is near zygomaticus major; too low or too medial can cause an asymmetric smile.",
+        "ar": "لما بتبتسم/بتضيق عينيها: بتظهر خطوط على شكل مروحة (crow's feet) بتشع من الزاوية الخارجية للعين. الحقن هنا قريب من عضلة الـ zygomaticus major — لو الحقن واطي أوي أو قريب من النص أوي ممكن يسبب ابتسامة غير متماثلة."
+      }
+    },
+    {
+      "id": "crowsfeet_r", "x": 230, "y": 132, "category": "muscle",
+      "label": { "en": "Right lateral canthus (orbicularis oculi)", "ar": "زاوية العين الخارجية اليمنى (Orbicularis oculi)" },
+      "rest": { "en": "At rest: smooth skin, no visible lines.", "ar": "في وضع الراحة: الجلد أملس، مفيش خطوط ظاهرة." },
+      "animated": {
+        "en": "On smiling or squinting: mirrors the left side, slightly milder.",
+        "ar": "لما بتبتسم/بتضيق عينيها: بيماثل الجانب الأيسر، بس أخف شوية."
+      }
+    }
+  ],
+  "safetyCriticalHotspots": ["glabella", "brow_r"],
+  "answerKey": {
+    "en": "Mixed static and dynamic upper-face aging (Glogau II–III): early static glabellar and forehead lines on top of strong dynamic frontalis and corrugator/procerus activity, plus dynamic-only crow's feet. The key finding is the mild, long-standing right brow/lid asymmetry: frontalis may be partly compensating, so a full, symmetric, high-dose frontalis relaxation could unmask or worsen brow ptosis on that side. A good plan treats frontalis cautiously (preserving a lower and more lateral band of activity, a 'brow-sparing' approach) and considers asymmetric dosing. Glabellar injections must stay superficial and away from the supratrochlear/supraorbital vessels. Crow's-feet injections stay superficial and away from zygomaticus major. A trainee who recommends 'the strongest possible' frontalis treatment without examining brow/lid position has missed the case's main safety point.",
+    "ar": "الحالة دي عندها نمط تقدم في السن مختلط بين static و dynamic في الجزء العلوي من الوجه (Glogau II–III): خطوط glabella والجبهة الأولية static، فوقها نشاط dynamic قوي في عضلات frontalis و corrugator/procerus، وكمان خطوط crow's feet اللي بتظهر dynamic بس. أهم حاجة لازم المتدرب يلاحظها هي عدم التماثل الخفيف والموجود من الأول في الحاجب/الجفن الأيمن — ممكن الـ frontalis يكون بيعوّض جزء منه، فلو حصل إرخاء كامل ومتماثل وبجرعة عالية للـ frontalis، ده ممكن يظهر أو يزوّد ترهل الحاجب على الجانب ده؛ الخطة الصح تعالج الـ frontalis بحذر (غالبًا بالحفاظ على شريط سفلي وأكتر ناحية الجانب من النشاط، ده اللي بيتسمى أحيانًا تقنية 'brow-sparing') وتاخد في الاعتبار جرعات غير متماثلة بدل جرعة متماثلة ثابتة. حقن الـ glabella لازم يكون سطحي (superficial) وبعيد عن نقاط الخطر عشان نتجنب أوعية الـ supratrochlear/supraorbital. حقن الـ crow's feet برضه لازم يفضل سطحي وبعيد عن الـ zygomaticus major. المتدرب اللي مايفحصش وضع الحاجب/الجفن قبل ما يوصي بـ 'أقوى علاج ممكن' للـ frontalis يبقى فوّت أهم نقطة أمان في الحالة."
+  },
+  "clinicalReviewStatus": "draft — not yet peer-reviewed by an independent clinician"
+}
