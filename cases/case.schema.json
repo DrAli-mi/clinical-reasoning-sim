@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/clinical-reasoning-sim/case.schema.json",
+  "title": "Clinical reasoning simulation case",
+  "type": "object",
+  "$defs": {
+    "text": {
+      "description": "Text in one or more languages, keyed by language code (en, ar, fr, ...). At least one language is required.",
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": { "type": "string", "minLength": 1 }
+    }
+  },
+  "required": ["id", "schemaVersion", "title", "patient", "opening", "facts", "hotspots", "answerKey"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "schemaVersion": { "const": "1.0" },
+    "specialty": { "type": "string" },
+    "procedure": { "type": "string" },
+    "phase": { "$ref": "#/$defs/text" },
+    "title": { "$ref": "#/$defs/text" },
+    "blurb": { "$ref": "#/$defs/text" },
+    "patient": {
+      "type": "object",
+      "required": ["name", "age", "sex"],
+      "properties": {
+        "name": { "$ref": "#/$defs/text" },
+        "age": { "type": "integer", "minimum": 0, "maximum": 120 },
+        "sex": { "enum": ["female", "male", "other"] },
+        "skinType": { "type": "string" },
+        "personaLanguage": { "$ref": "#/$defs/text" }
+      }
+    },
+    "opening": { "$ref": "#/$defs/text", "description": "The patient's first line, as they would say it." },
+    "animateLabel": { "$ref": "#/$defs/text", "description": "Label for the dynamic (in-motion) examination state." },
+    "facts": {
+      "description": "Background facts the virtual patient reveals only when asked a reasonable question.",
+      "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/text" }
+    },
+    "hotspots": {
+      "description": "Examinable regions. Each has a finding at rest and a finding in motion.",
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "category", "rest", "animated"],
+        "properties": {
+          "id": { "type": "string" },
+          "x": { "type": "number", "description": "Position on a 300x300 frontal face diagram (optional)." },
+          "y": { "type": "number" },
+          "category": { "enum": ["muscle", "vascular", "landmark", "duct-and-nerve", "nerve", "skin", "other"] },
+          "label": { "$ref": "#/$defs/text" },
+          "rest": { "$ref": "#/$defs/text" },
+          "animated": { "$ref": "#/$defs/text" }
+        }
+      }
+    },
+    "safetyCriticalHotspots": {
+      "description": "Hotspot ids a competent trainee must examine. Used to flag missed safety checks.",
+      "type": "array", "items": { "type": "string" }
+    },
+    "answerKey": { "$ref": "#/$defs/text", "description": "Expert reasoning for calibrating the scorer. Never shown verbatim to trainees." },
+    "clinicalReviewStatus": { "type": "string" }
+  }
+}
